@@ -1,0 +1,5 @@
+*.log
+previous-versions/
+.DS_Store
+*.iconset/
+*.app/
